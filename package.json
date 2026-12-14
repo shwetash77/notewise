@@ -1,0 +1,43 @@
+{
+  "name": "notewise",
+  "version": "0.1.0",
+  "description": "RAG-based course-notes Q&A API: Node.js, Express, TypeScript, GraphQL (Apollo), MongoDB",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "test": "jest --runInBand",
+    "typecheck": "tsc --noEmit",
+    "eval": "tsx src/eval/retrieval.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@apollo/server": "^4.13.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "graphql": "^16.15.0",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.13",
+    "multer": "^2.5.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
+    "@types/jest": "^29.5.14",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^20.19.43",
+    "@types/supertest": "^7.2.1",
+    "jest": "^29.7.0",
+    "supertest": "^7.3.2",
+    "ts-jest": "^29.4.15",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

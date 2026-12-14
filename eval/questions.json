@@ -1,0 +1,18 @@
+[
+  { "question": "Which HTTP verb creates a new resource in a REST API?", "expect": "POST creates one" },
+  { "question": "Why must REST requests carry an authorization token?", "expect": "stateless" },
+  { "question": "How does GraphQL avoid over-fetching?", "expect": "avoids over-fetching" },
+  { "question": "What do resolvers do in GraphQL?", "expect": "resolvers are the functions" },
+  { "question": "Why do indexes slow down writes?", "expect": "maintain the index" },
+  { "question": "What data structure do database indexes usually use?", "expect": "B-tree" },
+  { "question": "When is MongoDB a better fit than MySQL?", "expect": "shape changes often" },
+  { "question": "Which databases support joins and ACID transactions?", "expect": "ACID transactions" },
+  { "question": "What are the three parts of a JWT?", "expect": "header, a payload and a signature" },
+  { "question": "How does the server verify a token without storing a session?", "expect": "verifies the signature" },
+  { "question": "What is a Dockerfile used for?", "expect": "steps that build the image" },
+  { "question": "Why does a containerised app behave the same everywhere?", "expect": "isolated process" },
+  { "question": "What is a git branch?", "expect": "movable pointer" },
+  { "question": "What does a pull request do?", "expect": "review the branch" },
+  { "question": "Why does CI catch broken code early?", "expect": "failing test blocks the merge" },
+  { "question": "What does continuous deployment do after tests pass?", "expect": "ships passing builds" }
+]
